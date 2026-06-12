@@ -1,0 +1,10 @@
+gradio==5.49.1
+openai
+yfinance
+pandas
+matplotlib
+plotly
+seaborn
+numpy
+python-dotenv
+mplfinance
